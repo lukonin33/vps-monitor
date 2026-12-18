@@ -2187,3 +2187,4 @@
 2026-12-18T02:30:40Z,target_ip=186.246.14.127,zavod=000TIMEOUT,survey=000TIMEOUT,brand=000TIMEOUT,smm=301,ssh22=OK,tcp443=OK
 2026-12-18T08:41:36Z,target_ip=186.246.14.127,zavod=401,survey=200,brand=200,smm=301,ssh22=OK,tcp443=OK
 2026-12-18T15:21:38Z,target_ip=186.246.14.127,zavod=401,survey=200,brand=200,smm=301,ssh22=OK,tcp443=OK
+2026-12-18T19:52:44Z,target_ip=186.246.14.127,zavod=401,survey=200,brand=200,smm=301,ssh22=OK,tcp443=OK
